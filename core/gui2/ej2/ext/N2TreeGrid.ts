@@ -71,7 +71,8 @@ export class N2TreeGrid<STATE extends StateN2TreeGrid = StateN2TreeGrid> extends
 
 
 import {KeyboardEvents} from '@syncfusion/ej2-base';
-import {ColumnChooser, Data, ExcelQueryCellInfoEventArgs} from '@syncfusion/ej2-grids';
+import {ColumnChooser} from '@syncfusion/ej2-treegrid/src/treegrid/actions/column-chooser';
+import {Data, ExcelQueryCellInfoEventArgs} from '@syncfusion/ej2-grids';
 import {TreeGrid, TreeGridModel} from '@syncfusion/ej2-treegrid';
 import {TreeClipboard} from '@syncfusion/ej2-treegrid/src/treegrid/actions/clipboard';
 import {ColumnMenu} from '@syncfusion/ej2-treegrid/src/treegrid/actions/column-menu';
